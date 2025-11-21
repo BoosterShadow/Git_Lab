@@ -38,5 +38,6 @@ void main()
 	}
 	else
 		printf("\nLooks like it's cold outside");
+	printf("\nhelp");
 	_getch();
 }
